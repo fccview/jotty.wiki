@@ -2,6 +2,8 @@
   <img src="https://github.com/fccview/jotty/blob/main/public/app-icons/logos/logo-variation.svg" alt="Jotty Logo" width="100"> 
 </p>
 
+**note**: _This wiki is currently work in progress. Please come back soon to see it complete or feel free to help shape it up, all contributions are welcome!_
+
 # What is jotty·page
 
 Jotty is simple, self-hosted app for your checklists and notes.
