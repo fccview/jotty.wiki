@@ -2,7 +2,7 @@
 
 This document lists all major features added since the app's initial baseline (v1.0.0 Stable Beta), organized by release version.
 
-## **[1.9.2](https://github.com/fccview/jotty/releases/tag/1.9.2)
+## **[1.9.2](https://github.com/fccview/jotty/releases/tag/1.9.2)**
 
 ** Features**
 * **Archive:** Allow checklist/notes to be archived (only from sidebar from now). Once archived they will be available in `profile -> archive`
@@ -16,7 +16,7 @@ This document lists all major features added since the app's initial baseline (v
 `/api/categories` - GET
 
 
-## **[1.9.1](https://github.com/fccview/jotty/releases/tag/1.9.1)
+## **[1.9.1](https://github.com/fccview/jotty/releases/tag/1.9.1)**
 
 * **Security Update:** Keep image/file/video cache on private for private serving data and keep it public for truly public image (e.g. favicon)
 
