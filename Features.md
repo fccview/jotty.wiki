@@ -2,7 +2,25 @@
 
 This document lists all major features added since the app's initial baseline (v1.0.0 Stable Beta), organized by release version.
 
-## **[1.9.0](https://github.com/fccview/jotty/releases/tag/1.9.0)** (`:develop` unreleased tag)
+## **[1.9.2](https://github.com/fccview/jotty/releases/tag/1.9.2)
+
+** Features**
+* **Archive:** Allow checklist/notes to be archived (only from sidebar from now). Once archived they will be available in `profile -> archive`
+* **New settings:** Add settings in `profile->settings` to set how frequent you want autosave to happen. Autosave can still be disabled from the browser session settings modal, but also enabled/disabled persistently from your settings.
+
+** New api endpoints**
+
+`/api/note` - POST
+`/api/user` - GET
+`/api/{username}/user` - GET (only for Admin)
+`/api/categories` - GET
+
+
+## **[1.9.1](https://github.com/fccview/jotty/releases/tag/1.9.1)
+
+* **Security Update:** Keep image/file/video cache on private for private serving data and keep it public for truly public image (e.g. favicon)
+
+## **[1.9.0](https://github.com/fccview/jotty/releases/tag/1.9.0)**
 
 **Notes & Editor Features**
 * **Image and File Paste:** Allows copying and pasting of images and files from the clipboard into the editor.
