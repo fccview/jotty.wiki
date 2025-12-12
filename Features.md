@@ -2,6 +2,122 @@
 
 This document lists all major features added since the app's initial baseline (v1.0.0 Stable Beta), organized by release version.
 
+## **[1.12.2](https://github.com/fccview/jotty/releases/tag/1.12.2)**
+
+**Features**
+* **Custom 404 Page:** Added a custom 404 page for missing routes.
+* **Sidebar Scroll:** Sidebar now automatically scrolls to the active item.
+
+**Bug Fixes**
+* **Sanitisation:** Fixed harsh sanitisation to only remove specific tags (`iframe`, `embed`, `object`, `script`).
+* **UI Fixes:** Fixed login page spinner and blockquote/mermaid/file rendering in notes.
+* **Table of Contents:** Removed code comments from appearing in the TOC.
+
+## **[1.12.1](https://github.com/fccview/jotty/releases/tag/1.12.1)**
+
+**Bug Fixes**
+* **HTML Sanitisation:** Fixed HTML comments being stripped out by sanitisation.
+* **Webmanifest:** Allow app to run even if webmanifest folder permissions are not set (errors logged to console).
+
+## **[1.12.0](https://github.com/fccview/jotty/releases/tag/1.12.0)**
+
+**Notes & Editor Features**
+* **Hybrid Table Support:** Complex content (lists, codeblocks) is now allowed within tables. Tables automatically switch to HTML if complex content is used, regardless of user settings.
+* **Draw.io Integration:** Enabled support for multiple draw.io instances within the same note.
+
+**Checklist & Task Features**
+* **Mobile Drag/Drop:** Added ability to drag and drop checklist items on mobile.
+* **Sub-item Drag/Drop:** Added drag and drop for sub-items on simple checklists (move between parents or turn into parents).
+* **Input Focus:** Focus is maintained on the input field when adding sub-items.
+
+**Admin & Security**
+* **OIDC Roles:** Added support for OIDC admin roles on top of groups.
+* **Permissions:** Added extra environment variables to set permissions.
+
+**New API Endpoints**
+* **Tasks CRUD:** Full CRUD endpoints for tasks (`GET`, `POST`, `PUT`, `DELETE` at `/api/tasks`).
+* **Task Statuses:** Endpoints to manage task statuses (`/api/tasks/:taskId/statuses`).
+* **Task Items:** Endpoints to create and manage task items (`/api/tasks/:taskId/items`).
+* **Nested Item Support:** API now supports nested items via index paths (e.g., "0.1", "0.2.1").
+
+## **[1.11.1](https://github.com/fccview/jotty/releases/tag/1.11.1)**
+
+**Features**
+* **Cloning:** Added ability to **clone checklists and notes**.
+* **Reading Progress:** Added a visual progress bar while scrolling notes with reading time/character count (Beta).
+* **Import Safety:** Added a warning message when closing the checklist bulk import modal.
+
+**Bug Fixes**
+* **Performance:** Major memory reduction on build for systemd environments.
+* **Linking:** Fixed bilateral linking issues for consistent behavior.
+* **Kanban:** Fixed issue with updating statuses on new Kanban boards.
+
+**New API Endpoints**
+* **Checklists:** `POST`, `PUT`, and `DELETE` endpoints for checklists.
+* **Search/Filter:** Added query parameters for filtering by category, type, and search query (`q={query}`) for both notes and checklists.
+
+## **[1.11.0](https://github.com/fccview/jotty/releases/tag/1.11.0)**
+
+**Global Architecture**
+* **YAML Frontmatter:** Introduced YAML metadata to all notes/checklists (adds title, UUID, checklistType).
+* **UUID Implementation:** Refactored system to use immutable UUIDs for notes and checklists.
+* **Sidebar Drag/Drop:** Refactored sidebar behavior to allow dragging notes/categories into different subfolders/categories.
+* **Timezone Formats:** Added support for both `dd/mm/yyyy` and `mm/dd/yyyy` formats in settings.
+
+**Notes Features**
+* **Bidirectional Linking (Refactor):** Links now use `/jotty/<uuid>` format. Added a toggle to opt-out of bidirectional linking per link (reverting to standard path).
+* **Diagrams:** Native markdown integration for **Mermaid.js**.
+* **Draw.io:** Full embedded integration with **draw.io** (diagrams.net), including offline instance support via admin settings.
+
+**Checklist Features**
+* **Kanban Customization:** Kanban board status columns and colors are now fully customizable per board.
+* **Kanban Archiving:** Added ability to archive/unarchive Kanban items.
+* **Drag/Drop Refactor:** Improved checklist drag and drop performance.
+
+**API**
+* **OpenAPI Docs:** Full OpenAPI documentation available.
+* **Update Note:** Added endpoint to update notes.
+
+## **[1.10.2](https://github.com/fccview/jotty/releases/tag/1.10.2)**
+
+**Performance & Fixes**
+* **Checklist Performance:** Massive improvement to checklist performance; lazy loading for lists >50 items and optimistic UI updates for checking items.
+* **Emoji Caching:** Heavily cached emojis to prevent reloading on every refresh.
+* **TOC Scroll:** Table of contents now scrolls when headings reach the bottom of the screen.
+* **OIDC:** Allowed the use of "false" string for OIDC environment variables.
+
+## **[1.10.1](https://github.com/fccview/jotty/releases/tag/1.10.1)**
+
+**Features**
+* **Content Parsing:** Added setting to allow parsing of content (titles) across the app for sidebar styling (can be disabled for performance).
+
+**Bug Fixes**
+* **Search & Filter:** Fixed broken search results when categories have spaces and refactored category filters.
+* **Codeblocks:** Standardized codeblock fonts and fixed escaping issues.
+* **ARM Support:** Fixed binary issues affecting ARM architecture updates.
+
+## **[1.10.0](https://github.com/fccview/jotty/releases/tag/1.10.0)**
+
+**Global & UI Features**
+* **Performance Refactor:** Sidebar now parses filenames instead of full file content for significant performance gains.
+* **Sharing Refactor:** Completely refactored sharing with granular permissions (**View/Edit/Delete**). Shared items now stored in `.sharing.json`.
+* **Theming:** Ability to create/edit themes and add custom CSS directly from `Admin -> Styling`.
+* **PWA Customization:** Options to customize PWA splash screen and icons.
+* **Deletion:** Added ability to **delete items from the sidebar**.
+
+**Notes Features**
+* **Bidirectional Linking (Beta):** Type `@` in the editor to link notes. Includes a "Referenced by" section in linked notes.
+* **Relationship Graph:** Added a profile tab with a visual representation of note/checklist relationships.
+
+**Checklist Features**
+* **Recurring Items (Beta):** Added support for recurring checklist/task items (enabled in settings).
+* **Nested Collapse:** Nested subtasks automatically collapse if the parent is completed.
+* **Uncheck Suggestion:** Added prompt to uncheck already checked items (toggleable).
+
+**New API Endpoints**
+* `/api/health` - GET
+* `/api/manifest` - GET
+
 ## **[1.9.2](https://github.com/fccview/jotty/releases/tag/1.9.2)**
 
 ** Features**
