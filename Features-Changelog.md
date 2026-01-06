@@ -1,6 +1,69 @@
 # Jotty Feature History
 
-This document lists all major features added since the app's initial baseline (v1.0.0 Stable Beta), organized by release version.
+This document lists all major features added since the app's initial baseline (v1.0.0 Stable Beta), organised by release version.
+
+## **[1.15.1](https://github.com/fccview/jotty/releases/tag/1.15.1)**
+
+**Features**
+* **Localization:** Deprecated `LOCALE` env in favor of user-specific language settings (`DEFAULT_LOCALE` remains as fallback).
+* **UI Translation:** Added a dropdown in the user menu and settings to switch languages.
+* **Admin Settings:** Added option to hide the language selector from the header.
+* **Unraid Support:** Added official Unraid template support.
+
+## **[1.15.0](https://github.com/fccview/jotty/releases/tag/1.15.0)**
+
+**Global & UI Features**
+* **Translations:** Introduced full app translation support (Italian and English currently supported).
+* **MFA/2FA:** Added Multi-Factor Authentication support for local logins (via Authenticator apps).
+* **Settings Redesign:** Fully redesigned the settings UI.
+* **Context Sidebar:** Sidebar content is now relative to the active page (e.g., specific filters for Checklists or Notes pages).
+* **View Modes:** Added Card, List, and Grid view options for Home, Notes, and Checklist pages.
+* **Audit Logs:** Added full support for audit logs (user and admin views).
+* **How-To:** Added a dedicated `/howto` page and section.
+
+**Notes & Editor Features**
+* **Excalidraw:** Added support for Excalidraw (free mode).
+* **Skip Modal:** Added a user setting to skip the note creation modal.
+* **Encrypted Editing:** Allowed editing encrypted notes without requiring decryption first.
+* **Draw.io Proxy:** Added support for proxying draw.io via internal local networks.
+
+**Admin Features**
+* **Admin Privacy:** Added a flag to prevent admins from viewing user content.
+* **Admin Views:** Specific admin views for notes/checklists (`/admin/note/<uuid>`) respecting privacy flags.
+* **OIDC Fallback:** Added fallback to fetch claims from the user info endpoint if missing in callbacks.
+
+**New API Endpoints**
+* **Logs:** Endpoints for retrieving, exporting, and cleaning logs (`/api/logs`, `/api/logs/export`, `/api/logs/stats`, `/api/logs/cleanup`).
+
+## **[1.14.3](https://github.com/fccview/jotty/releases/tag/1.14.3)**
+
+**Features**
+* **Encryption Default:** Switched to **XChaCha20** as the default encryption method (symmetric).
+
+## **[1.14.1](https://github.com/fccview/jotty/releases/tag/1.14.1)**
+
+**Features**
+* **Codeblocks:** Restyled codeblocks and added support for significantly more languages.
+* **Theming:** Added `sakura-blue` and `sakura-red` themes.
+* **Default Filters:** Added ability to set default filters for Checklist and Note pages via settings.
+* **UX:** Auto-focus on name input when opening new folder/note modals.
+
+## **[1.14.0](https://github.com/fccview/jotty/releases/tag/1.14.0)**
+
+**Global & UI Features**
+* **PGP Encryption:** Added PGP encryption support for notes with key management in settings.
+* **UI Refresh:** Replaced Lucide icons with **Huge Icons**, reduced border radius, and adjusted the main color palette.
+* **Unified Loader:** Standardized loading screens across the application.
+* **Font Change:** Updated font to **Inter Variable**.
+* **Markdown Theming:** Added theming support for markdown editor syntax.
+
+## **[1.13.1](https://github.com/fccview/jotty/releases/tag/1.13.1)**
+
+**Notes & Editor Features**
+* **Improved Markdown:** Enhanced markdown editor with full syntax highlighting and tab support.
+* **Line Numbers:** Added optional line numbers to the markdown editor.
+* **Preview Mode:** Added a preview button to the rich editor.
+* **Minimal Mode:** Added a mode to fully disable the Rich Text Editor while retaining syntax support.
 
 ## **[1.12.2](https://github.com/fccview/jotty/releases/tag/1.12.2)**
 
